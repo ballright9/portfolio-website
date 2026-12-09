@@ -20,92 +20,51 @@ body {
     overflow-x: hidden;
 }
 
-.site-header {
+/* NAVIGATIE */
+
+.navbar {
+    padding: 25px 0;
     position: relative;
-    z-index: 5;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    max-width: 1320px;
-    margin: 0 auto;
-    padding: 28px 6%;
+    z-index: 10;
 }
 
 .logo {
-    color: var(--ink);
-    font-size: 1.55rem;
+    color: #ffffff;
+    font-size: 25px;
     font-weight: 800;
-    letter-spacing: -1px;
     text-decoration: none;
+    letter-spacing: -1px;
 }
 
 .logo span {
-    color: var(--blue);
+    color: #83a5ff;
 }
 
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.theme-button,
 .menu-button {
-    display: grid;
-    gap: 5px;
-    width: 48px;
-    height: 48px;
-    place-content: center;
-    border: 1px solid rgba(255, 255, 255, 0.28);
-    border-radius: 50%;
-    background: rgba(255, 255, 255, 0.06);
-    cursor: pointer;
-}
-
-.menu-button span {
-    display: block;
-    width: 18px;
-    height: 2px;
-    border-radius: 2px;
-    background: white;
-    transition: transform 0.2s ease, opacity 0.2s ease;
-}
-
-.menu-button[aria-expanded="true"] span:first-child {
-    transform: translateY(7px) rotate(45deg);
-}
-
-.menu-button[aria-expanded="true"] span:nth-child(2) {
-    opacity: 0;
-}
-
-.menu-button[aria-expanded="true"] span:last-child {
-    transform: translateY(-7px) rotate(-45deg);
-}
-
-.site-menu {
-    position: absolute;
-    top: 85px;
-    right: 6%;
-    display: none;
-    min-width: 190px;
-    padding: 12px;
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    border-radius: 16px;
-    background: rgba(12, 19, 34, 0.96);
-    box-shadow: 0 16px 42px rgba(0, 0, 0, 0.3);
-}
-
-.site-menu.is-open {
-    display: grid;
-}
-
-.site-menu a {
-    padding: 12px 14px;
-    border-radius: 10px;
-    color: var(--ink);
-    text-decoration: none;
-    transition: background 0.2s ease, color 0.2s ease;
-}
-
-.site-menu a:hover,
-.site-menu a:focus-visible {
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.07);
     color: white;
-    background: rgba(85, 136, 255, 0.2);
+    padding: 10px 17px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
 }
+
+.theme-button:hover,
+.menu-button:hover {
+    background: #83a5ff;
+    color: #10172a;
+}
+
+
 
 .hero {
     display: grid;

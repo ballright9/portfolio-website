@@ -9,13 +9,13 @@
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    <!-- Externe CSS -->
+    <!-- Eigen CSS -->
     <link rel="stylesheet" href="../styles/style.css">
 
     <!-- Bootstrap JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-    <!-- Externe JavaScript -->
+    <!-- Eigen JavaScript -->
     <script src="../scripts/script.js"></script>
 
     <!-- Lettertype -->
@@ -26,21 +26,16 @@
 
 <body>
     <header class="container position-relative">
-        <nav class="navbar" aria-label="Hoofdnavigatie">
-            <a class="brand" href="index.html">MIJN<span>PORTFOLIO</span></a>
+        <!-- Navigatie -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="../index.html" class="logo">lucas<span>.</span></a>
 
-            <button class="menu-button" id="menuButton" type="button" aria-label="Menu openen" aria-expanded="false"
-                aria-controls="menuPanel">
-                <span class="menu-icon" aria-hidden="true"></span>
-            </button>
-        </nav>
-
-        <div class="menu-panel d-none" id="menuPanel">
-            <a href="index.html">Home</a>
-            <a href="over-mij.html">Over mij</a>
-            <a href="projecten.html">Projecten</a>
-            <a href="contact.html">Contact</a>
+            <div class="nav-actions">
+                <a class="menu-button" href="../pages/menu.html">☰ Menu</a>
+            </div>
         </div>
+    </nav>
     </header>
 
     <main class="container">
