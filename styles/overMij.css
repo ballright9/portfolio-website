@@ -1,0 +1,505 @@
+/* ALGEMEEN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background:
+        radial-gradient(ellipse at 85% 55%,
+            #173e78 0%,
+            #101b32 45%,
+            #080b12 100%);
+    background-attachment: fixed;
+    color: #f5f6ff;
+    min-height: 100vh;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* NAVIGATIE */
+
+.navbar {
+    padding: 25px 0;
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #83a5ff;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.theme-button,
+.menu-button {
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.07);
+    color: white;
+    padding: 10px 17px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.theme-button:hover,
+.menu-button:hover {
+    background: #83a5ff;
+    color: #10172a;
+}
+
+
+/* HOOFDINHOUD */
+
+.main-wrapper {
+    padding: 20px 0 70px;
+}
+
+.breadcrumb {
+    display: flex;
+    gap: 9px;
+    color: #a4b0c9;
+    font-size: 13px;
+    margin-bottom: 38px;
+}
+
+.breadcrumb a {
+    color: #a4b0c9;
+    text-decoration: none;
+}
+
+.breadcrumb a:hover {
+    color: #83a5ff;
+}
+
+/* LINKER INTRO KAART */
+
+.intro-card {
+    padding: 35px;
+    border-radius: 25px;
+
+    background:
+        linear-gradient(135deg,
+            #171d49,
+            #4033a2,
+            #6249e9);
+
+    min-height: 350px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+}
+
+.section-number,
+.section-label,
+.card-label {
+    color: #91aaff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+}
+
+.intro-card h1 {
+    font-size: clamp(35px, 4vw, 50px);
+    font-weight: 800;
+    letter-spacing: -2px;
+    line-height: 1.1;
+    margin: 23px 0;
+}
+
+.intro-card p {
+    color: #e0e3ff;
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 350px;
+}
+
+.interest-label {
+    background: #83edc9;
+    color: #101b27;
+    border-radius: 13px;
+    padding: 14px 18px;
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+/* SOUNDWAVE */
+
+.soundwave {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 75px;
+    margin: 20px 0 30px;
+}
+
+.soundwave span {
+    display: block;
+    width: 4px;
+    border-radius: 10px;
+    background: #83a5ff;
+    animation: sound 1s ease-in-out infinite alternate;
+}
+
+.soundwave span:nth-child(3n) {
+    background: #83edc9;
+}
+
+.soundwave span:nth-child(1) {
+    height: 10px;
+}
+
+.soundwave span:nth-child(2) {
+    height: 20px;
+}
+
+.soundwave span:nth-child(3) {
+    height: 28px;
+}
+
+.soundwave span:nth-child(4) {
+    height: 15px;
+}
+
+.soundwave span:nth-child(5) {
+    height: 35px;
+}
+
+.soundwave span:nth-child(6) {
+    height: 18px;
+}
+
+.soundwave span:nth-child(7) {
+    height: 12px;
+}
+
+.soundwave span:nth-child(8) {
+    height: 25px;
+}
+
+.soundwave span:nth-child(9) {
+    height: 17px;
+}
+
+.soundwave span:nth-child(10) {
+    height: 30px;
+}
+
+.soundwave span:nth-child(11) {
+    height: 12px;
+}
+
+.soundwave span:nth-child(12) {
+    height: 38px;
+}
+
+.soundwave span:nth-child(n+13) {
+    height: 22px;
+}
+
+.soundwave span:nth-child(2n) {
+    animation-delay: 0.3s;
+}
+
+.soundwave span:nth-child(3n) {
+    animation-delay: 0.5s;
+}
+
+@keyframes sound {
+    from {
+        transform: scaleY(0.7);
+    }
+
+    to {
+        transform: scaleY(1.2);
+    }
+}
+
+/* SCHOOLPROJECT KAART */
+
+.project-card {
+    display: block;
+    padding: 25px;
+    border-radius: 18px;
+    background: rgba(137, 164, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    background: rgba(137, 164, 255, 0.2);
+}
+
+.project-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.project-card p {
+    color: #b7c3d8;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+/* RECHTERKANT */
+
+.about-section {
+    margin-bottom: 42px;
+}
+
+.about-section h2,
+.interests-section h2 {
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin: 12px 0;
+}
+
+.about-section p {
+    color: #b7c3d8;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* INTERESSES */
+
+.interests-section {
+    margin-bottom: 28px;
+}
+
+.interest-card {
+    height: 100%;
+    min-height: 195px;
+    padding: 23px;
+    border-radius: 19px;
+
+    background: rgba(255, 255, 255, 0.055);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    transition: 0.3s;
+}
+
+.interest-card:hover {
+    transform: translateY(-5px);
+    border-color: #83a5ff;
+    background: rgba(255, 255, 255, 0.09);
+}
+
+.interest-card h3 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 14px 0 10px;
+}
+
+.interest-card p {
+    color: #b7c3d8;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+/* BIJBAAN */
+
+.job-card {
+    padding: 25px;
+    border-radius: 19px;
+    background: rgba(137, 164, 255, 0.13);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.job-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 12px 0;
+}
+
+.job-card p {
+    color: #b7c3d8;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 0;
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 25px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    color: #8d9ab3;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* LIGHT MODE */
+
+body.light-mode {
+    background:
+        radial-gradient(ellipse at 85% 55%,
+            #dce8ff 0%,
+            #f0f3fa 55%,
+            #ffffff 100%);
+
+    color: #19213b;
+}
+
+.light-mode .logo {
+    color: #19213b;
+}
+
+.light-mode .theme-button,
+.light-mode .menu-button {
+    color: #19213b;
+    border-color: rgba(25, 33, 59, 0.2);
+}
+
+.light-mode .breadcrumb,
+.light-mode .breadcrumb a {
+    color: #65728b;
+}
+
+.light-mode .about-section p,
+.light-mode .interest-card p,
+.light-mode .job-card p,
+.light-mode .project-card p {
+    color: #65728b;
+}
+
+.light-mode .interest-card {
+    background: rgba(255, 255, 255, 0.75);
+    border-color: #dce3f0;
+}
+
+.light-mode .job-card,
+.light-mode .project-card {
+    background: rgba(222, 230, 248, 0.8);
+    border-color: #d5deef;
+}
+
+.light-mode .job-card h3,
+.light-mode .project-card h3 {
+    color: #19213b;
+}
+
+.light-mode .footer {
+    border-color: #dce3f0;
+    color: #65728b;
+}
+
+/* TABLET */
+
+@media (max-width: 991px) {
+
+    .intro-card {
+        min-height: 320px;
+    }
+
+    .about-section {
+        margin-top: 10px;
+    }
+
+    .main-wrapper {
+        padding-top: 15px;
+    }
+
+}
+
+/* MOBIEL */
+
+@media (max-width: 767px) {
+
+    .navbar {
+        padding: 18px 0;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .main-wrapper {
+        padding: 10px 0 45px;
+    }
+
+    .breadcrumb {
+        margin-bottom: 25px;
+    }
+
+    .intro-card {
+        padding: 27px;
+        min-height: 310px;
+        border-radius: 20px;
+    }
+
+    .intro-card h1 {
+        font-size: 39px;
+    }
+
+    .soundwave {
+        margin: 10px 0 20px;
+    }
+
+    .about-section {
+        margin-top: 15px;
+        margin-bottom: 35px;
+    }
+
+    .about-section h2,
+    .interests-section h2 {
+        font-size: 24px;
+    }
+
+    .interest-card {
+        min-height: auto;
+        padding: 23px;
+    }
+
+    .job-card {
+        margin-top: 25px;
+    }
+
+    .menu-links a {
+        font-size: 34px;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .theme-button,
+    .menu-button {
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+
+    .intro-card h1 {
+        font-size: 34px;
+    }
+
+}
